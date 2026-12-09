@@ -25,6 +25,8 @@ autoinstall:
   # https://curtin.readthedocs.io/en/latest/topics/storage.html
   # Disk layout
   storage:
+    swap:
+      size: 0
     config:
       # Setup the disk with GPT
       - id: sda

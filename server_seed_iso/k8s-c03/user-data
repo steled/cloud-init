@@ -25,6 +25,8 @@ autoinstall:
   # https://curtin.readthedocs.io/en/latest/topics/storage.html
   # Disk layout
   storage:
+    swap:
+      size: 0
     config:
       # Setup the disk with GPT
       - id: sda
@@ -133,7 +135,7 @@ autoinstall:
       - id: lv-home
         type: lvm_partition
         name: home
-        size: 4GB
+        size: 3GB
         volgroup: vg-system
       - id: format-home
         type: format
@@ -149,7 +151,7 @@ autoinstall:
       - id: sda3
         device: sda
         type: partition
-        size: 444GB
+        size: 445GB
         flag: linux
         preserve: false
 
